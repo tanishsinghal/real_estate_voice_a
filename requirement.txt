@@ -1,0 +1,1 @@
+pip install streamlit whisper sounddevice scipy pandas openai pyttsx3
